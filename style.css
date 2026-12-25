@@ -213,7 +213,7 @@ body:has(.joinPage:target,#alumni:target) .joinGrid,body:has(.joinPage:target,#a
 #members .roster h2{font:600 22px/1.4 "Segoe UI",Arial,"Microsoft YaHei",sans-serif;letter-spacing:-.015em;margin:0 0 24px}
 .roster ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 18px}
 .roster li{display:flex;align-items:center;gap:15px}
-.roster img{border-radius:10px;flex:none;object-fit:cover;background:var(--paper)}
+.roster img{border-radius:10px;flex:none;object-fit:cover;object-position:50% 14%;background:var(--paper)}
 .memberName{font-size:17px;font-weight:600;display:block;line-height:1.4}
 .memberName small{color:var(--gray);font-weight:400;font-size:14px;display:block;margin-top:2px}
 html:lang(zh) .memberName small{display:none}
