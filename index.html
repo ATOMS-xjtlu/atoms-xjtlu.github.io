@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ATOMs Lab · XJTLU</title>
+<link rel="stylesheet" href="style.css"></head>
+<body id="top">
+<header><div class="wrap">
+<a href="#top" class="brand" aria-label="ATOMs Lab"><svg viewBox="495 190 5770 2000" overflow="hidden" aria-hidden="true"><image width="6614" height="2362" href="logo.png"/></svg></a>
+<div class="headEnd"><nav id="nav"><a href="#research" data-cn="研究方向">Research</a><a href="#people" data-cn="团队">People</a><a href="publications.html" data-cn="论文">Publications</a><a href="#code" data-cn="代码">Code</a><a href="#news" data-cn="新闻">News</a><a href="collaborations.html" data-cn="科研合作">Research collaboration</a><a href="#join" data-cn="加入我们 ↘">Join us ↘</a></nav><button id="lang">中文</button><button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button></div>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="copy">
+<div class="eyebrow" data-cn="西交利物浦大学 · 生命与自然科学学院">Academy of Life and Natural Sciences &nbsp;·&nbsp; XJTLU</div>
+<h1><span data-cn="从蛋白质动态">From protein motion</span><br><em data-cn="到药物设计">to drug design.</em></h1>
+<p><span data-cn="">At the </span><strong data-cn="AI治疗与分子模拟实验室">AI Therapeutics &amp; Molecular Simulation Lab</strong><span data-cn="结合分子模拟与人工智能，研究药物作用的分子机制，并据此设计小分子、多肽和抗体。">, we combine molecular simulations and AI to understand how drugs work at the molecular level and to design small molecules, peptides and antibodies.</span></p>
+<div class="actions"><a class="primary" href="#research"><span data-cn="探索研究方向">Explore research</span><span class="arrow">↓</span></a><a class="textlink" href="#people" data-cn="认识团队　→">Meet the team　→</a></div>
+</div>
+<figure>
+<svg id="contour" viewBox="0 0 760 680" fill="none" aria-hidden="true" preserveAspectRatio="none"></svg>
+<div class="dial"><canvas width="800" height="800" tabindex="0" aria-label="C5aR1 and C5a peptide from PDB 7Y65. Drag or use arrow keys to rotate."></canvas></div>
+<div class="hint" data-cn="⤾ 拖动旋转">⤾ Drag to rotate</div>
+<figcaption class="legend"><span>C5aR1</span><span data-cn="C5a 多肽">C5a peptide</span><a href="https://www.rcsb.org/structure/7Y65" title="Feng et al., Cell Research (2023) · Chains D &amp; L">PDB 7Y65 ↗</a><button id="reset" title="Reset view / 重置视角" aria-label="Reset view">↺</button></figcaption>
+</figure>
+</div></section>
+<section id="research" class="block wrap">
+<div class="kicker" data-cn="研究思路">Our approach</div>
+<div class="approach">
+<div>
+<h2 data-cn="多尺度分子模拟">Multiscale molecular simulation</h2>
+<p data-cn="我们开发并应用多尺度计算方法，研究复杂生物分子体系中结构、动态与功能的关系。我们从原子间的相互作用出发，追踪蛋白质的构象变化，探究这些变化如何影响分子识别与信号传递。">We develop and apply multiscale computational methods to study how structure and dynamics shape the function of complex biomolecular systems. We trace how changes in atomic interactions alter protein conformations and influence molecular recognition and signalling.</p>
+</div>
+<div>
+<h2 data-cn="计算机辅助药物设计">Computer-aided drug design</h2>
+<p data-cn="我们将大规模分子模拟与人工智能相结合，在蛋白质的不同构象中寻找潜在的结合位点，设计候选分子。我们与实验化学家和生物学家密切合作，共同检验计算预测，并用实验结果指导下一轮设计。">We combine large-scale molecular simulations with AI to identify potential binding sites across protein conformations and design candidate molecules. Working closely with experimental chemists and biologists, we test our predictions and use the results to refine the next round of designs.</p>
+</div>
+</div>
+<div class="qTitle"><h2 data-cn="我们关注的三个问题">Questions we study</h2><span data-cn="拖动旋转 · 点击放大">Drag to rotate · Click to enlarge</span></div>
+<div class="cols">
+<article>
+<div class="example">
+<button type="button" class="art" aria-haspopup="dialog" data-fig="C5aR1 and Gᵢ · PDB 7Y65" data-zh="C5aR1 与 Gᵢ 蛋白 · PDB 7Y65" data-info="The C5a peptide (orange) binds C5aR1 (blue) on the side opposite the Gᵢ protein (teal and pale blue)." data-cninfo="橙色的 C5a 多肽与蓝色的 C5aR1 结合，受体另一侧连接着青色与浅蓝色的 Gᵢ 蛋白。" data-model="signal" title="Drag to rotate · Click to enlarge / 拖动旋转 · 点击放大"><img src="signal.png" alt="C5aR1 and Gᵢ · PDB 7Y65" loading="lazy" draggable="false"><canvas hidden aria-hidden="true"></canvas></button>
+<button type="button" class="homeView" aria-label="Reset view / 重置视角" title="Reset view / 重置视角">↺</button>
+<span class="num">01</span>
+</div>
+<div class="source"><span data-cn="C5aR1 与 Gᵢ 蛋白">C5aR1 and Gᵢ</span><a href="https://www.rcsb.org/structure/7Y65">PDB 7Y65 ↗</a></div>
+<h3 data-cn="配体结合与受体激活之间有哪些构象变化？">What links ligand binding to receptor activation?</h3><p data-cn="我们用分子动力学模拟追踪配体结合后受体内部的构象变化，研究 GPCR 的激活机制，寻找可供小分子调控的变构位点。">We track how ligand binding changes the shape of receptors, including GPCRs, and look for allosteric sites where small molecules could alter signalling.</p><a class="link" href="https://github.com/ATOMS-xjtlu/C5aR" data-cn="查看 C5aR1 分析代码 ↗">C5aR1 analysis code ↗</a></article>
+<article>
+<div class="example">
+<button type="button" class="art" aria-haspopup="dialog" data-fig="VNAR and lysozyme · PDB 1T6V" data-zh="VNAR 与溶菌酶 · PDB 1T6V" data-info="Orange marks residues of the shark VNAR domain (blue) within 4 Å of lysozyme (pale blue)." data-cninfo="蓝色为鲨鱼 VNAR 结构域，浅蓝色为溶菌酶。橙色标出与溶菌酶距离在 4 Å 以内的 VNAR 残基。" data-model="recognition" title="Drag to rotate · Click to enlarge / 拖动旋转 · 点击放大"><img src="recognition.png" alt="VNAR and lysozyme · PDB 1T6V" loading="lazy" draggable="false"><canvas hidden aria-hidden="true"></canvas></button>
+<button type="button" class="homeView" aria-label="Reset view / 重置视角" title="Reset view / 重置视角">↺</button>
+<span class="num">02</span>
+</div>
+<div class="source"><span data-cn="VNAR 与溶菌酶">VNAR and lysozyme</span><a href="https://www.rcsb.org/structure/1T6V">PDB 1T6V ↗</a></div>
+<h3 data-cn="能否设计出精准调控蛋白质活性的多肽和抗体？">Can we design peptides and antibodies to tune protein activity?</h3><p data-cn="我们结合 AI 序列设计与蛋白质界面模拟，研究哪些相互作用决定结合特异性，并与实验团队合作评估候选分子的功能。">We use AI to propose sequences and simulate protein interfaces to identify what makes binding selective. Experimental collaborators help us test how candidates affect function.</p><a class="link" href="https://github.com/ATOMS-xjtlu/VNAR" data-cn="查看 VNAR 项目 ↗">VNAR repository ↗</a></article>
+<article>
+<div class="example">
+<button type="button" class="art" aria-haspopup="dialog" data-fig="Tau filament · K311 and K353 · PDB 5O3L" data-zh="Tau 纤维 · K311 与 K353 · PDB 5O3L" data-info="The two colours distinguish the protofilaments of a Tau paired helical filament. Orange spheres mark the positions of K311 and K353, not their acetylation state." data-cninfo="蓝色和青色区分 Tau 双螺旋丝的两条原纤维。橙色球体只标出 K311 和 K353 的位置，未展示乙酰化状态。" data-model="filament" title="Drag to rotate · Click to enlarge / 拖动旋转 · 点击放大"><img src="filament.png" alt="Tau filament · K311 and K353 · PDB 5O3L" loading="lazy" draggable="false"><canvas hidden aria-hidden="true"></canvas></button>
+<button type="button" class="homeView" aria-label="Reset view / 重置视角" title="Reset view / 重置视角">↺</button>
+<span class="num">03</span>
+</div>
+<div class="source"><span data-cn="Tau 纤维 · K311 与 K353">Tau filament · K311 and K353</span><a href="https://www.rcsb.org/structure/5O3L">PDB 5O3L ↗</a></div>
+<h3 data-cn="蛋白质的微小变化在什么情况下会引发疾病？">When do small changes in a protein lead to disease?</h3><p data-cn="我们研究翻译后修饰和体细胞突变如何改变蛋白质构象与相互作用。例如，Tau 蛋白的两个位点同时发生乙酰化，会怎样影响淀粉样核心的稳定性？">We study how post-translational modifications and somatic mutations alter protein interactions. In Tau, we ask how acetylation at two sites affects the stability of the amyloid core.</p><a class="link" href="#tau" data-cn="阅读 Tau 研究 ↓">Read the Tau study ↓</a></article>
+</div></section>
+<section class="block tinted" id="papers"><div class="wrap">
+<div class="kicker" data-cn="论文与代码">Publications &amp; code</div>
+<div class="sectionTitle"><h2 data-cn="研究亮点">Research highlights</h2><a class="link" href="publications.html" data-cn="查看代表性论文 →">Selected publications →</a></div>
+<div class="paper" id="mstn">
+<button type="button" class="art" aria-haspopup="dialog" data-title="Computational Exploration of ActRII-Coupled Conformational Dynamics during Myostatin Signaling-Complex Assembly" data-fig="Graphical abstract · MSTN conformations and free energy landscape" data-zh="目录图 · MSTN 构象变化与自由能景观" title="View figure / 放大图片"><img src="mstn.png" alt="Graphical abstract · MSTN conformations and free energy landscape" loading="lazy"></button>
+<div><div class="meta" data-cn="J. Chem. Inf. Model. · 已接收">J. Chem. Inf. Model. · Accepted</div>
+<strong data-cn="模拟提示，结合 ActRII 后肌肉生长抑制素二聚体更倾向于开放">ActRII-bound myostatin favours open conformations in simulations</strong><p data-cn="常规与高斯加速分子动力学模拟显示，MSTN 两个亚基之间的张开运动与腕部区域的螺旋延长相互关联。">Conventional and accelerated molecular dynamics simulations suggest that the two subunits move apart as a helix in the wrist region lengthens.</p>
+<div class="byline"><span>Peirun Yang et al.</span><a href="https://github.com/ATOMS-xjtlu/MSTN" data-cn="代码 ↗">Code ↗</a><a href="https://doi.org/10.5281/zenodo.21286540" data-cn="模拟轨迹 ↗">MD trajectories ↗</a></div></div></div>
+<div class="paper" id="tau">
+<button type="button" class="art" aria-haspopup="dialog" data-title="Molecular Basis of Synergistic Tau Amyloid Core Inhibition by K311/K353 Acetylation via Microsecond MD Simulations" data-fig="Graphical abstract · Dual acetylation in Tau" data-zh="摘要图 · Tau 双位点乙酰化" title="View figure / 放大图片"><img src="tau.png" alt="Graphical abstract · Dual acetylation in Tau" loading="lazy"></button>
+<div><div class="meta" data-cn="J. Phys. Chem. B · 2026">J. Phys. Chem. B · 2026</div>
+<strong data-cn="Tau 模拟揭示双位点乙酰化对 β 折叠形成的协同抑制">Cooperative effects of dual acetylation in early Tau assembly</strong><p data-cn="在 R3–R4 二聚体中，K311 和 K353 同时乙酰化的抑制作用超过两个位点单独作用之和。">In simulations, acetylating K311 and K353 together reduced β-sheet formation in the R3–R4 dimer more than the sum of their individual effects.</p>
+<div class="byline"><span>Jiaxuan Wu, Xinyu He et al.</span><a href="https://doi.org/10.1021/acs.jpcb.6c01124" data-cn="论文 ↗">Paper ↗</a><a href="https://github.com/ATOMS-xjtlu/Tau-Kac" data-cn="代码 ↗">Code ↗</a></div></div></div>
+<div class="paper" id="oglc">
+<button type="button" class="art" aria-haspopup="dialog" data-title="Time-resolved multiomics profiling reveals chromatin O-GlcNAc modification promotes senescence-associated transcriptional program" data-fig="Fig. 9 · Transcriptional reprogramming during senescence" data-zh="图 9 · 细胞衰老过程中的转录重编程" title="View figure / 放大图片"><img src="oglc.png" alt="Fig. 9 · Transcriptional reprogramming during senescence" loading="lazy"></button>
+<div><div class="meta" data-cn="Nature Communications · 2026">Nature Communications · 2026</div>
+<strong data-cn="O-GlcNAc 修饰在细胞衰老中发挥双向转录调控作用">O-GlcNAc helps switch genes on and off during cellular senescence</strong><p data-cn="O-GlcNAc 修饰促进两类复合物组装。TF–SWI/SNF 激活衰老相关分泌表型基因，NuRD 则抑制细胞周期相关基因。">O-GlcNAc promotes the assembly of two complexes. TF–SWI/SNF activates genes linked to the senescence-associated secretory phenotype, while NuRD represses cell-cycle genes.</p>
+<div class="byline"><span>Nana Zhang et al.</span><a href="https://doi.org/10.1038/s41467-025-68143-z" data-cn="论文 ↗">Paper ↗</a></div></div></div>
+<div class="paper" id="enkd">
+<button type="button" class="art" aria-haspopup="dialog" data-title="ENKD1 modulates innate immune responses through enhanced geranylgeranyl pyrophosphate synthase activity" data-fig="Fig. 5M · GGPS1 pocket dynamics" data-zh="图 5M · GGPS1 口袋的开合动态" title="View figure / 放大图片"><img src="enkd.png" alt="Fig. 5M · GGPS1 pocket dynamics" loading="lazy"></button>
+<div><div class="meta" data-cn="Cell Reports · 2025">Cell Reports · 2025</div>
+<strong data-cn="柔性环区的运动或可解释 ENKD1 为何增强 GGPS1 活性">A flexible loop may explain why ENKD1 enhances GGPS1 activity</strong><p data-cn="模拟提示，ENKD1 结合后，GGPS1 底物结合口袋上方的环区发生构象变化，使口袋保持开放的时间更长。">Simulations suggest that ENKD1 shifts a loop above the substrate-binding pocket of GGPS1, allowing the pocket to stay open longer.</p>
+<div class="byline"><span>Tianyu Zhang et al.</span><a href="https://doi.org/10.1016/j.celrep.2025.115397" data-cn="论文 ↗">Paper ↗</a></div></div></div>
+<div class="paper" id="dp53">
+<button type="button" class="art" aria-haspopup="dialog" data-title="An engineered DNA aptamer-based PROTAC for precise therapy of p53-R175H hotspot mutant-driven cancer" data-fig="Fig. 2a, detail · Model of the p53-R175H–dp53m–CRBN complex" data-zh="图 2a 局部 · p53-R175H–dp53m–CRBN 三元复合物模型" title="View figure / 放大图片"><img src="dp53.png" alt="Fig. 2a, detail · Model of the p53-R175H–dp53m–CRBN complex" loading="lazy"></button>
+<div><div class="meta" data-cn="Science Bulletin · 2024">Science Bulletin · 2024</div>
+<strong data-cn="基于适配体的降解剂选择性降解 p53-R175H，保留野生型 p53">An aptamer-based degrader targets p53-R175H and spares wild-type p53</strong><p data-cn="研究团队通过多轮分子对接优化 DNA 适配体，使降解剂 dp53m 能够特异性识别突变型 p53。">The team used iterative molecular docking to refine the DNA aptamer that directs the degrader dp53m to mutant p53.</p>
+<div class="byline"><span>Lingping Kong et al.</span><a href="https://doi.org/10.1016/j.scib.2024.05.017" data-cn="论文 ↗">Paper ↗</a></div></div></div>
+<div class="code" id="code"><h2><a class="gitLink" href="https://github.com/ATOMS-xjtlu"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round">
+<path d="M10 11V29M10 28C10 17 30 25 30 13"/><circle cx="10" cy="7" r="4"/><circle cx="10" cy="33" r="4"/><circle cx="30" cy="9" r="4" fill="#e99b5c"/></svg><span data-cn="实验室 GitHub 代码库 ↗">ATOMs on GitHub ↗</span></a></h2>
+<div class="repos"><a href="https://github.com/ATOMS-xjtlu/C5aR">
+<svg viewBox="0 0 100 68" width="94" height="64" aria-hidden="true" fill="none" stroke="#244885" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M5 23H95M5 48H95" stroke="#9acaca" stroke-dasharray="2 5" stroke-width="4"/>
+ <path d="M12 12Q19 6 19 19V51Q24 64 29 51V19Q34 8 39 19V51Q44 58 49 51V19Q54 4 59 19V51Q64 63 69 51V19Q74 7 79 19V52L89 59"/>
+ <path d="M19 20V50M39 20V50M59 20V50M79 20V50" stroke-width="7"/>
+ <path d="M29 20V50M49 20V50M69 20V50" stroke="#55a9ab" stroke-width="7"/>
+ <path d="M39 8L45 11L52 5L61 7" stroke="#e38d4d" stroke-width="5"/></svg>
+<strong>C5aR ↗</strong><small data-cn="受体信号传导">Receptor signalling</small></a>
+<a href="https://github.com/ATOMS-xjtlu/NuRD">
+<svg viewBox="0 0 100 68" width="94" height="64" aria-hidden="true" fill="none" stroke="#244885" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+ <g fill="#dfedf9"><circle cx="39" cy="29" r="13"/><circle cx="61" cy="29" r="13"/><circle cx="39" cy="47" r="13"/><circle cx="61" cy="47" r="13"/></g>
+ <path d="M4 46C15 45 16 21 33 18C80 6 99 36 48 40C1 44 15 71 70 55Q85 51 95 28" stroke="#39989b" stroke-width="4"/>
+ <path d="M39 18L34 8L24 10" stroke="#db8341"/><circle cx="24" cy="10" r="5" fill="#efa561" stroke="white"/></svg>
+<strong>NuRD ↗</strong><small data-cn="染色质重塑">Chromatin remodelling</small></a>
+<a href="https://github.com/ATOMS-xjtlu/Tau-Kac">
+<svg viewBox="0 0 100 68" width="94" height="64" aria-hidden="true" fill="none" stroke="#244885" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+ <path transform="translate(0 0)" d="M13 24L26 13H54L64 22H79L87 14" stroke="#244885" stroke-width="7"/><path transform="translate(0 13)" d="M13 24L26 13H54L64 22H79L87 14" stroke="#59ada9" stroke-width="7"/><path transform="translate(0 26)" d="M13 24L26 13H54L64 22H79L87 14" stroke="#244885" stroke-width="7"/>
+ <path d="M31 13V6M66 48V60" stroke="#cb7433"/><g fill="#e99b5c" stroke="white"><circle cx="31" cy="7" r="6"/><circle cx="66" cy="60" r="6"/></g></svg>
+<strong>Tau-Kac ↗</strong><small data-cn="Tau 乙酰化">Tau acetylation</small></a>
+<a href="https://github.com/ATOMS-xjtlu/MSTN">
+<svg viewBox="0 0 100 68" width="94" height="64" aria-hidden="true" fill="none" stroke="#244885" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M48 42Q37 32 31 20C24 5 4 15 14 27L30 41C4 19 2 43 24 49Q44 57 48 42Z" fill="#ccdef6"/>
+ <path d="M52 42Q63 32 69 20C76 5 96 15 86 27L70 41C96 19 98 43 76 49Q56 57 52 42Z" fill="#bce2df" stroke="#378a90"/>
+ <path d="M44 43H56" stroke="#e79857" stroke-width="6"/>
+ <path d="M39 19L36 9L46 12M61 19L64 9L54 12" stroke="#d78340"/></svg>
+<strong>MSTN ↗</strong><small data-cn="肌肉生长抑制素动态">Myostatin dynamics</small></a>
+<a href="https://github.com/ATOMS-xjtlu/VNAR">
+<svg viewBox="0 0 100 68" width="94" height="64" aria-hidden="true" fill="none" stroke="#244885" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M15 11Q25 3 33 9L47 14L61 6Q85 0 85 19L67 25L52 19L40 26L19 22Z" fill="#cae2f6" stroke="#628cb9"/>
+ <path d="M32 37Q35 15 43 35Q53 9 60 32Q72 16 70 37" stroke="#df8849" stroke-width="5"/>
+ <path d="M31 36Q50 29 71 36L65 56Q50 66 36 56Z" fill="#d4ebe9"/>
+ <path d="M41 39L44 54M51 37V56M61 39L58 54" stroke="#338c8f" stroke-width="4"/></svg>
+<strong>VNAR ↗</strong><small data-cn="单域抗体">Single-domain antibodies</small></a></div></div>
+</div></section>
+<section class="wrap block" id="people">
+<div class="kicker" data-cn="团队">People</div><div class="sectionTitle"><h2 data-cn="认识团队">Meet the team</h2><a class="link" href="members.html" data-cn="在组成员与往届组员 →">Members &amp; alumni →</a></div>
+<div class="people">
+<div class="person">
+<div class="personHead"><img src="wu.png" alt="" width="88" height="88"><div><h3 data-cn="吴思晋 博士">Dr Sijin Wu</h3><span data-cn="课题组负责人 · 助理教授">Principal Investigator · Assistant Professor</span></div></div>
+<p data-cn="吴思晋博士利用分子动力学模拟研究突变和翻译后修饰如何改变蛋白质的构象与功能。他尤其关注蛋白质的变构调控，并将对蛋白质动态变化的认识用于小分子药物、多肽和抗体设计。">Dr Wu uses molecular dynamics simulations to study how mutations and post-translational modifications alter protein structure and function. He is particularly interested in allosteric regulation and uses insights into protein motion to guide the design of small molecules, peptides and antibodies.</p>
+<details><summary data-cn="学术与产业经历">Academic and industry experience</summary><p data-cn="吴博士在大连理工大学获得博士学位，在美国俄亥俄州立大学药学院完成博士后研究。他曾任中国科学院大连化学物理研究所副研究员，也曾在企业带领团队开发基于分子动力学模拟的抗体可开发性预测方法。">Dr Wu earned his PhD at Dalian University of Technology and completed postdoctoral research at The Ohio State University College of Pharmacy. He worked at the Dalian Institute of Chemical Physics, Chinese Academy of Sciences, and led an industry team developing simulation methods to predict antibody developability.</p></details>
+<div class="personLinks"><a class="link" href="mailto:Sijin.Wu@xjtlu.edu.cn">Sijin.Wu@xjtlu.edu.cn</a><a class="link" href="https://scholar.xjtlu.edu.cn/en/persons/SijinWu" data-cn="西浦学术主页 ↗">XJTLU profile ↗</a></div>
+</div>
+<div class="person">
+<div class="personHead"><img src="huang.png" alt="" width="88" height="88"><div><h3 data-cn="黄戴赟 博士">Dr Daiyun Huang</h3><span data-cn="课题组负责人 · 助理教授">Principal Investigator · Assistant Professor</span></div></div>
+<p data-cn="黄戴赟博士开发用于生成小分子和多肽的人工智能模型。他还利用可解释的神经网络研究哪些分子特征影响生物大分子之间的相互作用，为蛋白降解靶向嵌合体（PROTAC）和分子胶的设计提供依据。">Dr Huang develops AI models that generate small molecules and peptides. He also uses interpretable neural networks to identify molecular features that shape interactions between macromolecules, with applications in the design of PROTACs and molecular glues.</p>
+<details><summary data-cn="学术经历">Academic background</summary><p data-cn="黄博士在英国利物浦大学获得数学学士学位，在牛津大学获得统计科学硕士学位，随后在利物浦大学获得生物信息学与计算机科学博士学位。他在西交利物浦大学与复旦大学联合培养的博士后阶段从事人工智能辅助药物设计研究。">Dr Huang studied mathematics at the University of Liverpool and earned an MSc in Statistical Science at the University of Oxford. He returned to Liverpool for a PhD in Bioinformatics and Computer Science, followed by joint postdoctoral research in AI-assisted drug design at XJTLU and Fudan University.</p></details>
+<div class="personLinks"><a class="link" href="mailto:Daiyun.Huang02@xjtlu.edu.cn">Daiyun.Huang02@xjtlu.edu.cn</a><a class="link" href="https://scholar.xjtlu.edu.cn/en/persons/DaiyunHuang02" data-cn="西浦学术主页 ↗">XJTLU profile ↗</a></div>
+</div>
+</div></section>
+<section class="block tinted" id="news"><div class="wrap">
+<div class="kicker">ATOMs Lab</div><div class="sectionTitle"><h2 data-cn="学术新闻">Academic news</h2><a class="link" href="https://www.x-mol.com/groups/ATOMS/news" data-cn="更多新闻（X-MOL）↗">News archive on X-MOL ↗</a></div>
+<a class="news" href="https://www.x-mol.com/groups/ATOMS/news/129630"><span><time datetime="2026-10-25">2026-10-25</time><small class="meta" data-cn="学生获奖">Student award</small></span><b data-cn="ATOMs 学生团队凭肌肉生长抑制素隐藏口袋研究获第十八届全国大学生药苑论坛创新成果三等奖">ATOMs students win third prize at the National Undergraduate Pharmacy Forum for research on a hidden pocket in myostatin</b><span>↗</span></a>
+<a class="news" href="https://www.x-mol.com/groups/ATOMS/news/118347"><span><time datetime="2026-06-04">2026-06-04</time><small class="meta" data-cn="科研成果">Publication</small></span><b data-cn="合作研究发表于《Advanced Science》，揭示 PRMT1 介导的 LDHA 甲基化如何调控肠道炎症">A collaborative study in Advanced Science reveals how PRMT1-mediated methylation of LDHA regulates intestinal inflammation</b><span>↗</span></a>
+<a class="news" href="https://www.x-mol.com/groups/ATOMS/news/106115"><span><time datetime="2025-12-09">2025-12-09</time><small class="meta" data-cn="学术交流">Conference</small></span><b data-cn="吴思晋博士受邀参加核酸适体与功能核酸大会（SANA 2025）">Dr Sijin Wu invited to SANA 2025, a conference on aptamers and functional nucleic acids</b><span>↗</span></a>
+</div></section></main>
+
+<footer><div class="wrap"><div class="joinGrid">
+<div id="join"><div class="kicker" data-cn="加入我们">Join us</div><h2 data-cn="学生科研与招生">Student opportunities</h2>
+<div class="paths"><a href="students.html" data-cn="本科生与硕士生科研">Undergraduate &amp; master’s research</a>
+<a href="phd.html" data-cn="博士研究机会">PhD opportunities</a></div></div>
+<div class="partner"><div class="kicker" data-cn="学术与产业伙伴">Academic &amp; industry partners</div><h2 data-cn="科研合作">Research collaboration</h2>
+<p data-cn="我们与实验团队合作研究蛋白质动态、探索药物作用机制，共同设计新的小分子、多肽和抗体。">We work with experimental teams to study protein dynamics, investigate drug action and design small molecules, peptides and antibodies.</p>
+<a href="collaborations.html" data-cn="了解合作方向 →">Explore collaboration areas →</a></div>
+<div class="contacts">
+<a href="mailto:Sijin.Wu@xjtlu.edu.cn"><strong data-cn="吴思晋 博士">Dr Sijin Wu</strong>Sijin.Wu@xjtlu.edu.cn</a>
+<a href="mailto:Daiyun.Huang02@xjtlu.edu.cn"><strong data-cn="黄戴赟 博士">Dr Daiyun Huang</strong>Daiyun.Huang02@xjtlu.edu.cn</a>
+</div>
+</div>
+<div class="end">
+<a class="gitLink" href="https://github.com/ATOMS-xjtlu"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round">
+<path d="M10 11V29M10 28C10 17 30 25 30 13"/><circle cx="10" cy="7" r="4"/><circle cx="10" cy="33" r="4"/><circle cx="30" cy="9" r="4" fill="#e99b5c"/></svg><span>ATOMS-xjtlu · GitHub ↗</span></a>
+<div class="resources">
+<a href="http://www.cysteinome.net/Cysteinome/index.php/Cysteinome" data-cn="Cysteinome 数据库 ↗">Cysteinome database ↗</a>
+<a href="https://www.x-mol.com/groups/ATOMS" data-zh-href="https://www.x-mol.com/groups/ATOMS?lang=zh" data-cn="X-MOL 旧主页 ↗">X-MOL lab archive ↗</a>
+<a href="https://www.xjtlu.edu.cn/en" data-zh-href="https://www.xjtlu.edu.cn/zh" data-cn="西交利物浦大学 ↗">Xi’an Jiaotong-Liverpool University ↗</a>
+<a href="https://www.xjtlu.edu.cn/en/study/departments/academy-of-life-and-natural-sciences" data-zh-href="https://www.xjtlu.edu.cn/zh/study/departments/academy-of-life-and-natural-sciences" data-cn="生命与自然科学学院 ↗">Academy of Life and Natural Sciences ↗</a>
+</div>
+<div class="signature"><span data-cn="ATOMs Lab · 中国苏州">ATOMs Lab · Suzhou, China</span><a href="#top" data-cn="返回顶部 ↑">Back to top ↑</a></div></div></div></footer>
+<dialog id="viewer" aria-labelledby="caption"><div class="bar"><b id="caption"></b><button type="button" class="largeReset" title="Reset view / 重置视角" aria-label="Reset view / 重置视角" hidden>↺</button><button type="button" class="dismiss" aria-label="Close / 关闭" autofocus>×</button></div><div class="stage"><img alt="" draggable="false"><canvas hidden aria-hidden="true"></canvas></div><p></p></dialog>
+<script src="navigation.js"></script>
+<script>
+const viewer=document.querySelector('#viewer')
+document.querySelector('main').addEventListener('click',e=>{
+ const button=e.target.closest('.art')
+ if(!button)return
+ const img=viewer.querySelector('img'),label=document.documentElement.lang==='en'?button.dataset.fig:button.dataset.zh
+ img.src=button.querySelector('img').src
+ img.alt=label
+ viewer.querySelector('b').textContent=label
+ viewer.querySelector('p').textContent=button.dataset.info?(document.documentElement.lang==='en'?button.dataset.info:button.dataset.cninfo):button.dataset.title+' · '+button.closest('.paper').querySelector('.meta').textContent
+ activeModel=button.controls3d||null
+ stage.classList.toggle('rotatable',!!activeModel)
+ stage.tabIndex=activeModel?0:-1
+ largeReset.hidden=!activeModel
+ viewer.showModal()
+ if(activeModel)activeModel.open()
+})
+viewer.onclick=e=>{if(e.target===viewer||e.target.closest('.dismiss'))viewer.close()}
+
+for(let i=0;i<34;i++){
+ const el=document.createElementNS('http://www.w3.org/2000/svg','path')
+ el.setAttribute('d','M -50 '+(465+i*10)+' C 176 '+(504+i*10)+' 130 '+(192+9*i)+' 360 '+(270+5*i)+' S 521 '+(-30+10*i)+' 840 '+(20+8*i))
+ el.setAttribute('stroke','#398f92');el.setAttribute('stroke-opacity','.115');el.setAttribute('stroke-width','.8');document.querySelector('#contour').append(el)
+}
+</script><script src="structures.js">
+</script></body></html>
