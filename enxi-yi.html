@@ -32,6 +32,18 @@ dialog button{position:absolute;right:6px;top:5px;border:0;padding:1px 8px;backg
 .figure-open img{display:block;width:100%;height:auto}
 .research-figure figcaption{font-size:13px;color:#607484;margin-top:8px;line-height:1.45}
 #modelDialog img{max-width:90vw;max-height:89vh}
+
+aside .wrap{display:block}
+aside h1{margin:6px 0 20px}
+.experience-grid{display:grid;grid-template-columns:1.08fr 1fr;column-gap:clamp(28px,5vw,64px);row-gap:20px;align-items:start}
+.experience-grid>div{min-width:0}
+.experience-grid h2{margin:0 0 10px}
+.experience-grid .detail{color:#607484;margin-top:9px}
+.experience-grid .education-item{margin:0;color:#607484;line-height:1.55}
+.experience-grid .education-item+.education-item{margin-top:10px}
+.experience-grid .degree{display:block;font-weight:600;color:#506779}
+.experience-grid .school{display:block;font-size:15px}
+@media(max-width:740px){.experience-grid{grid-template-columns:1fr;row-gap:18px}aside h1{margin-bottom:16px}.experience-grid .school{font-size:14px}}
 </style>
 
 <header><div class="wrap">
@@ -41,15 +53,18 @@ dialog button{position:absolute;right:6px;top:5px;border:0;padding:1px 8px;backg
 
 
 
-<aside><div class="wrap"><div><h1><span lang="en">Enxi Yi <small>易恩西</small></span><span lang="zh-CN">易恩西 <small>Enxi Yi</small></span></h1>
+<aside><div class="wrap"><h1><span lang="en">Enxi Yi <small>易恩西</small></span><span lang="zh-CN">易恩西 <small>Enxi Yi</small></span></h1>
+<div class="experience-grid">
+<div><h2><span lang="en">Lab Experience</span><span lang="zh-CN">组内经历</span></h2>
 <div class="roles">
 <div><strong><span lang="en">Summer Undergraduate Research Fellowship (SURF), 2025</span><span lang="zh-CN">暑期本科生研究项目（SURF），2025 年</span></strong></div>
 <div><strong><span lang="en">Final Year Project (FYP), 2025–2026</span><span lang="zh-CN">本科毕业设计（FYP），2025–2026 年</span></strong></div>
 <div><strong><span lang="en">Research Assistant, 2026–present</span><span lang="zh-CN">科研助理，2026 年至今</span></strong></div>
 </div>
-<p class="detail"><span lang="en">Supervisor: Dr. Sijin Wu</span><span lang="zh-CN">导师：吴思晋博士</span></p>
-<p class="detail"><span lang="en">BEng in Biopharmaceuticals, Wisdom Lake Academy of Pharmacy, XJTLU, 2022–2026</span><span lang="zh-CN">西交利物浦大学慧湖药学院，生物制药工学学士，2022–2026</span></p>
-<p class="detail"><span lang="en">MS in Biotechnology (Bioinformatics), Johns Hopkins University, starting in 2027</span><span lang="zh-CN">约翰斯·霍普金斯大学，生物技术理学硕士（生物信息学方向），2027 年入学</span></p>
+<p class="detail"><span lang="en">Supervisor: Dr. Sijin Wu</span><span lang="zh-CN">导师：吴思晋博士</span></p></div>
+<div><h2><span lang="en">Education</span><span lang="zh-CN">教育经历</span></h2>
+<p class="education-item"><span class="degree"><span lang="en">BEng in Biopharmaceuticals</span><span lang="zh-CN">生物制药工学学士</span></span><span class="school"><span lang="en">Wisdom Lake Academy of Pharmacy, XJTLU · 2022–2026</span><span lang="zh-CN">西交利物浦大学慧湖药学院 · 2022–2026</span></span></p>
+<p class="education-item"><span class="degree"><span lang="en">MS in Biotechnology (Bioinformatics)</span><span lang="zh-CN">生物技术理学硕士（生物信息学方向）</span></span><span class="school"><span lang="en">Johns Hopkins University · Starting in 2027</span><span lang="zh-CN">约翰斯·霍普金斯大学 · 2027 年入学</span></span></p></div>
 </div></div></aside>
 <main class="wrap"><section>
 <h2><span lang="en">Research interests</span><span lang="zh-CN">研究兴趣</span></h2>
